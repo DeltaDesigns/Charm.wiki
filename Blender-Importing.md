@@ -11,5 +11,5 @@ https://gyazo.com/e43a728c4de7f9b3bae8dd5912bce00f
 The rest is on you now. As mentioned, only the textures will import with the map. You will have to recreate the shaders yourself which, depending on what the shader is, can be simple to extremely complex.
 
 
-https://youtu.be/4Hrt4k2O2yY
+https://www.youtube.com/watch?v=4Hrt4k2O2yY&
 
