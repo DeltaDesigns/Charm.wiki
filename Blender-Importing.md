@@ -1,12 +1,16 @@
-Make sure you have "Generate Blender Importing Script" set to True, and the output texture format as PNG or TGA!
+Make sure you have the output texture format setting in Charm as PNG or TGA!
 
-![image](https://user-images.githubusercontent.com/50308149/187108665-4d8a9168-77ea-4265-8d44-56d4befe0495.png)
+**DO NOT MANUALLY IMPORT THE FBX**
 
-**DO NOT MANUALLY IMPORT THE FBX, USE THE SCRIPT IN THE OUTPUT FOLDER (WHERE THE FBX IS)**
+![image](https://user-images.githubusercontent.com/50308149/202613052-fa8f0b5a-e0b9-435c-a8b2-fd5cbf7f55dc.png)
 
-Open Blender and go to the "Scripting" tab at the top, drag and drop the script into the text editor and press run (the play button). That's it.
-It may take a good bit of time depending on what your importing, optimization isn't perfect yet.
-https://gyazo.com/e43a728c4de7f9b3bae8dd5912bce00f
+## How to do the thing:
+- Open Blender and install the import addon (blender_map_importer_addon.py) 
+![image](https://user-images.githubusercontent.com/50308149/202613699-5acad4c6-d5c7-432c-8db4-394ecdd1d16b.png)
+
+- Once its installed, go to "File - Import - 'Destiny 2 Map Importer (.cfg)'"
+- Navigate to the ripped maps folder and select the "name"_info.cfg(s), then click import
+- Wait a little and it should be done
 
 The rest is on you now. As mentioned, only the textures will import with the map. You will have to recreate the shaders yourself which, depending on what the shader is, can be simple to extremely complex.
 
