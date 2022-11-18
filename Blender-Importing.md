@@ -6,7 +6,7 @@ Make sure you have the output texture format setting in Charm as PNG or TGA!
 
 ## How to do the thing:
 - Open Blender and install the import addon (blender_map_importer_addon.py) 
-![image](https://user-images.githubusercontent.com/50308149/202613699-5acad4c6-d5c7-432c-8db4-394ecdd1d16b.png)
+![image](https://user-images.githubusercontent.com/50308149/202613931-921da124-e12a-4ba0-8cc2-16985aa0a9c4.png)
 
 - Once its installed, go to "File - Import - 'Destiny 2 Map Importer (.cfg)'"
 - Navigate to the ripped maps folder and select the "name"_info.cfg(s), then click import
