@@ -13,7 +13,3 @@ Make sure you have the output texture format setting in Charm as PNG or TGA!
 - Wait a little and it should be done
 
 The rest is on you now. As mentioned, only the textures will import with the map. You will have to recreate the shaders yourself which, depending on what the shader is, can be simple to extremely complex.
-
-
-https://www.youtube.com/watch?v=4Hrt4k2O2yY&
-
