@@ -10,6 +10,6 @@ Make sure you have the output texture format setting in Charm as PNG or TGA!
 
 - Once its installed, go to "File - Import - 'Destiny 2 Map Importer (.cfg)'"
 - Navigate to the ripped maps folder and select the "name"_info.cfg(s), then click import
-- Wait a little and it should be done
+- Wait a little (or awhile if importing a large map) and it should be done
 
 The rest is on you now. As mentioned, only the textures will import with the map. You will have to recreate the shaders yourself which, depending on what the shader is, can be simple to extremely complex.
