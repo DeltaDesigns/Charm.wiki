@@ -1,6 +1,6 @@
 # How to import Charm rips into Source 2
 
-Copy files from shaders/source2 to your addons "Shaders" folder, and the .vmat, textures, and .vmdl files to "materials", "materials/textures", and "models" respectively.
+Copy the Shaders, Models, Materials and Textures folder to your S&Box's addon folder
 
 **To compile shaders:**
 
