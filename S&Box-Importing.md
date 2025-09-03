@@ -2,7 +2,7 @@
 # This **does not** cover more advanced things such importing entire maps, this is just a basic guide for basic models.
 
 ### Copy the Shaders, Textures and Models folders to your S&Box projects 'Asset' folder.
-* For singular model exports, put them in your projects 'Models' folder.
+* For singular model exports, put the fbx and vmdl files in your projects 'Models' folder.
 * It is recommended to copy your models last so they can properly find the compiled materials/shaders.
 * You may have to restart S&Box for everything to properly work.
 
