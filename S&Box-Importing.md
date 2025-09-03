@@ -12,4 +12,4 @@ https://github.com/Facepunch/sbox-issues/issues/9126, you can get around this by
 
 Drag and drop all the .shader files into your addons shaders folder while you have S&Box open, this should automatically trigger the compile process. This will take a while if you're compiling dozens to hundreds of shaders, a single shader should compile in a couple seconds or less (depending on your hardware).
 
-
+For importing maps, see [Here](https://github.com/DeltaDesigns/SBox-Destiny-2-Map-Importer)
