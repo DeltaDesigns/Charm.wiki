@@ -8,7 +8,7 @@ Make sure you have the output texture format setting in Charm as PNG or TGA!
 - Open Blender and install the import addon ([Link](https://github.com/DeltaDesigns/d2-map-importer-addon/releases))
 ![image](https://user-images.githubusercontent.com/50308149/202613931-921da124-e12a-4ba0-8cc2-16985aa0a9c4.png)
 
-- Once its installed, go to "File - Import - 'Destiny 2 Map Importer (.cfg)'"
+- Once its installed, go to "File - Import - 'Tiger Importer (.cfg)'"
 - Navigate to the ripped maps folder and select the "name"_info.cfg(s), then click import
 - Wait a little (or awhile if importing a large map) and it should be done
 
